@@ -1,2 +1,2 @@
-# BookFlow-
-Smart Scheduling Platform for Service-Based Businesses focused on small clinic consultations.
+# BookFlow
+Smart Barber Shop Management System
